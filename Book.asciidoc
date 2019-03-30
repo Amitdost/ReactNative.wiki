@@ -1,0 +1,722 @@
+React React Notes for Notes Professionals 
+for Professionals Native Native 
+GoalKicker.com Free Programming Books 
+80+ pages of professional hints and tricks 
+This is not an unocial aliated free with All book ocial trademarks created the React property for Native and educational registered of group(s) their respective purposes trademarks or company(s). Disclaimer owners and are is 
+Contents 
+About 1 ................................................................................................................................................................................... Chapter 1: Getting started with React Native 2 ................................................................................................ Section 1.1: Setup for Mac 2 ............................................................................................................................................. Section 1.2: Setup for Linux (Ubuntu) 8 .......................................................................................................................... Section 1.3: Setup for Windows 10 .................................................................................................................................. Chapter 2: Hello World 12 ............................................................................................................................................. Section 2.1: Editing index.ios.js or index.android.js 12 ................................................................................................... Section 2.2: Hello world! 12 .............................................................................................................................................. Chapter 3: Props 13 .......................................................................................................................................................... Section 3.1: PropTypes 13 ................................................................................................................................................ Section 3.2: What are props? 14 ..................................................................................................................................... Section 3.3: Use of props 14 ............................................................................................................................................ Section 3.4: Default Props 15 .......................................................................................................................................... Chapter 4: Multiple props rendering 16 ................................................................................................................ Section 4.1: render multiple variables 16 ........................................................................................................................ Chapter 5: Modal 17 ........................................................................................................................................................ Section 5.1: Modal Basic Example 17 .............................................................................................................................. Section 5.2: Transparent Modal Example 18 ................................................................................................................. Chapter 6: State 20 .......................................................................................................................................................... Section 6.1: setState 20 ..................................................................................................................................................... Section 6.2: Initialize State 22 .......................................................................................................................................... Chapter 7: Routing 23 ..................................................................................................................................................... Section 7.1: Navigator component 23 ............................................................................................................................. Chapter 8: Styling 24 ....................................................................................................................................................... Section 8.1: Conditional Styling 24 .................................................................................................................................. Section 8.2: Styling using inline styles 24 ....................................................................................................................... Section 8.3: Styling using a stylesheet 24 ...................................................................................................................... Section 8.4: Adding multiple styles 24 ............................................................................................................................ Chapter 9: Layout 26 ....................................................................................................................................................... Section 9.1: Flexbox 26 ...................................................................................................................................................... Chapter 10: Components 35 ......................................................................................................................................... Section 10.1: Basic Component 35 ................................................................................................................................... Section 10.2: Stateful Component 35 .............................................................................................................................. Section 10.3: Stateless Component 35 ............................................................................................................................ Chapter 11: ListView 37 ................................................................................................................................................... Section 11.1: Simple Example 37 ....................................................................................................................................... Chapter 12: RefreshControl with ListView 38 ...................................................................................................... Section 12.1: Refresh Control with ListView Full Example 38 ........................................................................................ Section 12.2: Refresh Control 39 ..................................................................................................................................... Section 12.3: onRefresh function Example 39 ................................................................................................................ Chapter 13: WebView 41 ................................................................................................................................................ Section 13.1: Simple component using webview 41 ....................................................................................................... Chapter 14: Command Line Instructions 42 ........................................................................................................ Section 14.1: Check version installed 42 .......................................................................................................................... Section 14.2: Initialize and getting started with React Native project 42 .................................................................... 
+Section 14.3: Upgrade existing project to latest RN version 42 ................................................................................... Section 14.4: Add android project for your app 42 ....................................................................................................... Section 14.5: Logging 43 .................................................................................................................................................. Section 14.6: Start React Native Packager 43 ............................................................................................................... Chapter 15: HTTP Requests 44 ................................................................................................................................... Section 15.1: Using Promises with the fetch API and Redux 44 .................................................................................... Section 15.2: HTTP with the fetch API 44 ........................................................................................................................ Section 15.3: Networking with XMLHttpRequest 45 ....................................................................................................... Section 15.4: WebSockets 45 ........................................................................................................................................... Section 15.5: Http with axios 45 ....................................................................................................................................... Section 15.6: Web Socket with Socket.io 47 .................................................................................................................... Chapter 16: Platform Module 49 ................................................................................................................................ Section 16.1: Find the OS Type/Version 49 ..................................................................................................................... Chapter 17: Images 50 .................................................................................................................................................... Section 17.1: Image Module 50 ......................................................................................................................................... Section 17.2: Image Example 50 ...................................................................................................................................... Section 17.3: Conditional Image Source 50 .................................................................................................................... Section 17.4: Using variable for image path 50 ............................................................................................................. Section 17.5: To fit an Image 51 ...................................................................................................................................... Chapter 18: Custom Fonts 52 ...................................................................................................................................... Section 18.1: Custom fonts for both Android and IOS 52 .............................................................................................. Section 18.2: Steps to use custom fonts in React Native (Android) 53 ....................................................................... Section 18.3: Steps to use custom fonts in React Native (iOS) 53 ............................................................................... Chapter 19: Animation API 56 ...................................................................................................................................... Section 19.1: Animate an Image 56 ................................................................................................................................. Chapter 20: Android - Hardware Back Button 57 ............................................................................................ Section 20.1: Detect Hardware back button presses in Android 57 ............................................................................ Section 20.2: Example of BackAndroid along with Navigator 57 ............................................................................... Section 20.3: Hardware back button handling using BackHandler and Navigation Properties (without 
+using deprecated BackAndroid & deprecated Navigator) 58 ............................................................................. Section 20.4: Example of Hardware back button detection using BackHandler 59 ................................................. Chapter 21: Run an app on device (Android Version) 60 .............................................................................. Section 21.1: Running an app on Android Device 60 ..................................................................................................... Chapter 22: Native Modules 61 .................................................................................................................................. Section 22.1: Create your Native Module (IOS) 61 ........................................................................................................ Chapter 23: Linking Native API 63 ............................................................................................................................. Section 23.1: Outgoing Links 63 ....................................................................................................................................... Section 23.2: Incomming Links 63 ................................................................................................................................... Chapter 24: ESLint in React Native 65 ................................................................................................................... Section 24.1: How to start 65 ........................................................................................................................................... Chapter 25: Integration with Firebase for Authentication 66 .................................................................... Section 25.1: Authentication In React Native Using Firebase 66 .................................................................................. Section 25.2: React Native - ListView with Firebase 66 ................................................................................................ Chapter 26: Navigator Best Practices 69 .............................................................................................................. Section 26.1: Navigator 69 ............................................................................................................................................... Section 26.2: Use react-navigation for navigation in react native apps 71 ............................................................... Section 26.3: react-native Navigation with react-native-router-flux 72 ..................................................................... Chapter 27: Navigator with buttons injected from pages 74 .................................................................... 
+Section 27.1: Introduction 74 ............................................................................................................................................ Section 27.2: Full commented example 74 .................................................................................................................... Chapter 28: Create a shareable APK for android 77 ...................................................................................... Section 28.1: Create a key to sign the APK 77 ............................................................................................................... Section 28.2: Once the key is generated, use it to generate the installable build: 77 ............................................... Section 28.3: Generate the build using gradle 77 ......................................................................................................... Section 28.4: Upload or share the generated APK 77 .................................................................................................. Chapter 29: PushNotification 78 ................................................................................................................................ Section 29.1: Push Notification Simple Setup 78 ............................................................................................................ Section 29.2: Navigating to scene from Notification 80 ............................................................................................... Chapter 30: Render Best Practises 82 .................................................................................................................... Section 30.1: Functions in JSX 82 .................................................................................................................................... Chapter 31: Debugging 83 ............................................................................................................................................. Section 31.1: Start Remote JS Debugging in Android 83 .............................................................................................. Section 31.2: Using console.log() 83 ................................................................................................................................ Chapter 32: Unit Testing 84 ......................................................................................................................................... Section 32.1: Unit Test In React Native Using Jest 84 ................................................................................................... Credits 85 .............................................................................................................................................................................. You may also like 87 ........................................................................................................................................................ 
+About 
+Please feel free to share this PDF with anyone for free, latest version of this book can be downloaded from: https://goalkicker.com/ReactNativeBook 
+This React Native Notes for Professionals book is compiled from Stack Overflow Documentation, the content is written by the beautiful people at Stack Overflow. Text content is released under Creative Commons BY-SA, see credits at the end of this book whom contributed to the various chapters. Images may be copyright of their respective owners unless otherwise specified 
+This is an unofficial free book created for educational purposes and is not affiliated with official React Native group(s) or company(s) nor Stack Overflow. All trademarks and registered trademarks are the property of their respective company owners 
+The information presented in this book is not guaranteed to be correct nor accurate, use at your own risk 
+Please send feedback and corrections to web@petercv.com 
+GoalKicker.com – React Native Notes for Professionals 1 
+Chapter 1: Getting started with React Native 
+Section 1.1: Setup for Mac 
+Installing package manager Homebrew brew 
+Paste that at a Terminal prompt. 
+/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)" 
+Installing Xcode IDE 
+Download it using link below or find it on Mac App Store 
+https://developer.apple.com/download/ 
+NOTE: If you have Xcode-beta.app installed along with production version of Xcode.app, make sure you are using production version of xcodebuild tool. You can set it with: 
+sudo xcode-select -switch /Applications/Xcode.app/Contents/Developer/ 
+Installing Android environment 
+Git git 
+*If you have installed XCode, Git is already installed, otherwise run the following 
+brew install git 
+Latest JDK 
+Android Studio 
+Choose a Custom installation 
+GoalKicker.com – React Native Notes for Professionals 2 
+GoalKicker.com – React Native Notes for Professionals 3 
+Choose both Performance and Android Virtual Device 
+GoalKicker.com – React Native Notes for Professionals 4 
+After installation, choose Configure -> SDK Manager from the Android Studio welcome window. 
+GoalKicker.com – React Native Notes for Professionals 5 
+In the SDK Platforms window, choose Show Package Details and under Android 6.0 (Marshmallow), make sure that Google APIs, Intel x86 Atom System Image, Intel x86 Atom_64 System Image, and Google APIs Intel x86 Atom_64 System Image are checked. 
+GoalKicker.com – React Native Notes for Professionals 6 
+In the SDK Tools window, choose Show Package Details and under Android SDK Build Tools, make sure that Android SDK Build-Tools 23.0.1 is selected. 
+Environment Variable ANDROID_HOME 
+Ensure the ANDROID_HOME environment variable points to your existing Android SDK. To do that, add this to your ~/.bashrc, ~/.bash_profile (or whatever your shell uses) and re-open your terminal: 
+If you installed the SDK without Android Studio, then it may be something like: /usr/local/opt/android-sdk 
+export ANDROID_HOME=~/Library/Android/sdk 
+Dependencies for Mac 
+You will need Xcode for iOS and Android Studio for android, node.js, the React Native command line tools, and Watchman. 
+We recommend installing node and watchman via Homebrew. 
+brew install node brew install watchman 
+Watchman is a tool by Facebook for watching changes in the filesystem. It is highly recommended you install it for better performance. It is optional. 
+Node comes with npm, which lets you install the React Native command line interface. 
+npm install -g react-native-cli 
+If you get a permission error, try with sudo: 
+sudo npm install -g react-native-cli. 
+For iOS the easiest way to install Xcode is via the Mac App Store. And for android download and install Android Studio. 
+If you plan to make changes in Java code, we recommend Gradle Daemon which speeds up the build. 
+Testing your React Native Installation 
+Use the React Native command line tools to generate a new React Native project called "AwesomeProject", then run react-native run-ios inside the newly created folder. 
+react-native init AwesomeProject cd AwesomeProject react-native run-ios 
+You should see your new app running in the iOS Simulator shortly. react-native run-ios is just one way to run your app - you can also run it directly from within Xcode or Nuclide. 
+Modifying your app 
+Now that you have successfully run the app, let's modify it. 
+Open index.ios.js or index.android.js in your text editor of choice and edit some lines. 
+GoalKicker.com – React Native Notes for Professionals 7 
+Hit Command⌘ + R in your iOS Simulator to reload the app and see your change! That's it! 
+Congratulations! You've successfully run and modified your first React Native app. 
+source: Getting Started - React-Native 
+Section 1.2: Setup for Linux (Ubuntu) 
+1) Setup Node.JS 
+Start the terminal and run the following commands to install nodeJS: 
+curl -sL https://deb.nodesource.com/setup_5.x | sudo -E bash - 
+sudo apt-get install nodejs 
+If node command is unavailable 
+sudo ln -s /usr/bin/nodejs /usr/bin/node 
+Alternatives NodeJS instalations: 
+curl -sL https://deb.nodesource.com/setup_6.x | sudo -E bash - sudo apt-get install -y nodejs 
+orcurl -sL https://deb.nodesource.com/setup_7.x | sudo -E bash - sudo apt-get install -y nodejs 
+check if you have the current version 
+node -v 
+Run the npm to install the react-native 
+sudo npm install -g react-native-cli 
+2) Setup Java 
+sudo apt-get install lib32stdc++6 lib32z1 openjdk-7-jdk 
+3) Setup Android Studio: 
+Android SDK or Android Studio 
+http://developer.android.com/sdk/index.html 
+Android SDK e ENV 
+export ANDROID_HOME=/YOUR/LOCAL/ANDROID/SDK export PATH=$PATH:$ANDROID_HOME/tools:$ANDROID_HOME/platform-tools 
+4) Setup emulator: 
+On the terminal run the command 
+android 
+Select "SDK Platforms" from within the SDK Manager and you should see a blue checkmark next to "Android 7.0 
+GoalKicker.com – React Native Notes for Professionals 8 
+(Nougat)". In case it is not, click on the checkbox and then "Apply". 
+GoalKicker.com – React Native Notes for Professionals 9 
+5) Start a project 
+Example app init 
+react-native init ReactNativeDemo && cd ReactNativeDemo 
+Obs: Always check if the version on android/app/build.gradle is the same as the Build Tools downloaded on your android SDK 
+android { 
+compileSdkVersion XX buildToolsVersion "XX.X.X" ... 
+6) Run the project 
+Open Android AVD to set up a virtual android. Execute the command line: 
+android avd 
+Follow the instructions to create a virtual device and start it 
+Open another terminal and run the command lines: 
+react-native run-android 
+react-native start 
+Section 1.3: Setup for Windows 
+Note: You cannot develop react-native apps for iOS on Windows, only react-native android apps. 
+The official setup docs for react-native on windows can be found here. If you need more details there is a granular guide here. 
+Tools/Environment 
+Windows 10 command line tool (eg Powershell or windows command line) Chocolatey (steps to setup via PowerShell) The JDK (version 8) Android Studio An Intel machine with Virtualization technology enabled for HAXM (optional, only needed if you want to use an emulator) 
+1) Setup your machine for react native development 
+Start the command line as an administrator run the following commands: 
+choco install nodejs.install choco install python2 
+Restart command line as an administrator so you can run npm 
+npm install -g react-native-cli 
+After running the last command copy the directory that react-native was installed in. You will need this for Step 4. I tried this on two computers in one case it was: C:\Program Files (x86)\Nodist\v-x64\6.2.2. In the other it was: C:\Users\admin\AppData\Roaming\npm 
+2) Set your Environment Variables 
+A Step by Step guide with images can be found here for this section. 
+Open the Environment Variables window by navigating to: 
+[Right click] "Start" menu -> System -> Advanced System Settings -> Environment Variables 
+In the bottom section find the "Path" System Variable and add the location that react-native was installed to in step 1. 
+If you haven't added an ANDROID_HOME environment variable you will have to do that here too. While still in the "Environment Variables" window, add a new System Variable with the name "ANDROID_HOME" and value as the path to your android sdk. 
+Then restart the command line as an admin so you can run react-native commands in it. 
+3) Create your project In command line, navigate to the folder you want to place your project and run the following command: 
+react-native init ProjectName 
+GoalKicker.com – React Native Notes for Professionals 10 
+4) Run your project Start an emulator from android studio Navigate to the root directory of your project in command line and run it: 
+cd ProjectName react-native run-android 
+You may run into dependency issues. For example, there may be an error that you do not have the correct build tools version. To fix this you will have to open the sdk manager in Android Studio and download the build tools from there. 
+Congrats! 
+To refresh the ui you can press the r key twice while in the emulator and running the app. To see developer options you can press ctrl + m. 
+GoalKicker.com – React Native Notes for Professionals 11 
+Chapter 2: Hello World 
+Section 2.1: Editing index.ios.js or index.android.js 
+Open index.ios.js or index.android.js and delete everything between the <View> </View>. After that, write <Text> Hello World! </Text> and run the emulator. 
+You should see Hello World! written on the screen! 
+Congrats! You've successfully written your first Hello World! 
+Section 2.2: Hello world! 
+import React, { Component } from 'react'; import { AppRegistry, Text } from 'react-native'; 
+class HelloWorldApp extends Component { 
+render() { return ( 
+<Text>Hello world!</Text> ); } }AppRegistry.registerComponent('HelloWorldApp', () => HelloWorldApp); 
+GoalKicker.com – React Native Notes for Professionals 12 
+Chapter 3: Props 
+Props, or properties, are data that is passed to child components in a React application. React components render UI elements based on their props and their internal state. The props that a component takes (and uses) defines how it can be controlled from the outside. 
+Section 3.1: PropTypes 
+The prop-types package allows you to add runtime type checking to your component that ensures the types of the props passed to the component are correct. For instance, if you don't pass a name or isYummy prop to the component below it will throw an error in development mode. In production mode the prop type checks are not done. Defining propTypes can make your component more readable and maintainable. 
+import React, { Component } from 'react'; import PropTypes from 'prop-types'; import { AppRegistry, Text, View } from 'react-native'; 
+import styles from './styles.js'; 
+class Recipe extends Component { 
+static propTypes = { 
+name: PropTypes.string.isRequired, isYummy: PropTypes.bool.isRequired } render() { return ( 
+<View style={styles.container}> 
+<Text>{this.props.name}</Text> {this.props.isYummy ? <Text>THIS RECIPE IS YUMMY</Text> : null} </View> ) } }AppRegistry.registerComponent('Recipe', () => Recipe); 
+// Using the component <Recipe name="Pancakes" isYummy={true} /> 
+Multiple PropTypes 
+You can also have multiple propTypes for one props. For example, the name props I'm taking can also be an object, I can write it as. 
+static propTypes = { 
+name: PropTypes.oneOfType([ 
+PropTypes.string, PropTypes.object ]) }Children Props 
+There is also a special props called children, which is not passed in like 
+GoalKicker.com – React Native Notes for Professionals 13 
+<Recipe children={something}/> 
+Instead, you should do this 
+<Recipe> 
+<Text>Hello React Native</Text> </Recipe> 
+then you can do this in Recipe's render: 
+return ( 
+<View style={styles.container}> 
+{this.props.children} {this.props.isYummy ? <Text>THIS RECIPE IS YUMMY</Text> : null} </View> )You will have a <Text> component in your Recipe saying Hello React Native, pretty cool hum? 
+And the propType of children is 
+children: PropTypes.node 
+Section 3.2: What are props? 
+Props are used to transfer data from parent to child component. Props are read only. Child component can only get the props passed from parent using this.props.keyName. Using props one can make his component reusable. 
+Section 3.3: Use of props 
+Once setup is completed. Copy the code below to index.android.js or to index.ios.js file to use the props. 
+import React, { Component } from 'react'; import { AppRegistry, Text, View } from 'react-native'; 
+class Greeting extends Component { 
+render() { return ( 
+<Text>Hello {this.props.name}!</Text> ); } }class LotsOfGreetings extends Component { 
+render() { return ( 
+<View style={{alignItems: 'center'}}> 
+<Greeting name='Rexxar' /> <Greeting name='Jaina' /> <Greeting name='Valeera' /> </View> ); } }AppRegistry.registerComponent('LotsOfGreetings', () => LotsOfGreetings); 
+GoalKicker.com – React Native Notes for Professionals 14 
+Using props one can make his component generic. For example, you have a Button component. You can pass different props to that component, so that one can place that button anywhere in his view. 
+source: Props-React Native 
+Section 3.4: Default Props 
+defaultProps allows you to set default prop values for your component. In the below example if you do not pass the name props, it will display John otherwise it will display the passed value 
+class Example extends Component { 
+render() { return ( <View> 
+<Text>{this.props.name}</Text> </View> ) } }Example.defaultProps = { 
+name: 'John' } 
+GoalKicker.com – React Native Notes for Professionals 15 
+Chapter 4: Multiple props rendering 
+Section 4.1: render multiple variables 
+For rendering multiple props or variables we can use ``. 
+render() { 
+let firstName = 'test'; let lastName = 'name'; return ( 
+<View style={styles.container}> 
+<Text>{`${firstName} ${lastName}` } </Text> </View> ); } 
+Output: test name 
+GoalKicker.com – React Native Notes for Professionals 16 
+Chapter 5: Modal 
+Prop details animationType it's an enum of ('none', 'slide', 'fade') and it controls modal animation. 
+visible its a bool that controls modal visiblity. 
+onShow it allows passing a function that will be called once the modal has been shown. 
+transparent bool to set transparency. onRequestClose (android) it always defining a method that will be called when user tabs back button 
+onOrientationChange (IOS) it always defining a method that will be called when orientation changes 
+supportedOrientations (IOS) enum('portrait', 'portrait-upside-down', 'landscape', 'landscape-left', 'landscape-right') 
+Modal component is a simple way to present content above an enclosing view. 
+Section 5.1: Modal Basic Example 
+import React, { Component } from 'react'; import { Modal, Text, View, Button, StyleSheet, } from 'react-native'; 
+const styles = StyleSheet.create({ 
+mainContainer: { marginTop: 22, }, modalContainer: { marginTop: 22, }, }); 
+class Example extends Component { 
+constructor() { 
+super(); this.state = { 
+visibility: false, }; } setModalVisibility(visible) { 
+this.setState({ 
+visibility: visible, }); } render() { return ( 
+<View style={styles.mainContainer}> 
+<Modal 
+animationType={'slide'} transparent={false} visible={this.state.visibility} > 
+<View style={styles.modalContainer}> 
+<View> 
+GoalKicker.com – React Native Notes for Professionals 17 
+<Text>I'm a simple Modal</Text> <Button 
+color="#000" onPress={() => this.setModalVisibility(!this.state.visibility)} title="Hide Modal" /> </View> </View> </Modal> 
+<Button 
+color="#000" onPress={() => this.setModalVisibility(true)} title="Show Modal" /> </View> ); } }export default Example; 
+Section 5.2: Transparent Modal Example 
+See this example here. 
+import React, { Component } from 'react'; import { Text, View, StyleSheet, Button, Modal } from 'react-native'; import { Constants } from 'expo'; 
+export default class App extends Component { 
+state = { 
+modalVisible: false, }; _handleButtonPress = () => { 
+this.setModalVisible(true); }; setModalVisible = (visible) => { 
+this.setState({modalVisible: visible}); } render() { 
+var modalBackgroundStyle = { 
+backgroundColor: 'rgba(0, 0, 0, 0.5)' }; var innerContainerTransparentStyle = {backgroundColor: '#fff', padding: 20}; return ( 
+<View style={styles.container}> <Modal animationType='fade' 
+transparent={true} visible={this.state.modalVisible} onRequestClose={() => this.setModalVisible(false)} > <View style={[styles.container, modalBackgroundStyle]}> 
+<View style={innerContainerTransparentStyle}> 
+<Text>This is a modal</Text> <Button title='close' 
+onPress={this.setModalVisible.bind(this, false)}/> 
+GoalKicker.com – React Native Notes for Professionals 18 
+</View> </View> </Modal> <Button 
+title="Press me" onPress={this._handleButtonPress} /> 
+</View> ); } }const styles = StyleSheet.create({ 
+container: { flex: 1, alignItems: 'center', justifyContent: 'center', paddingTop: Constants.statusBarHeight, backgroundColor: '#ecf0f1', } }); 
+GoalKicker.com – React Native Notes for Professionals 19 
+Chapter 6: State 
+Section 6.1: setState 
+To change view in your application you can use setState - this will re-render your component and any of its child components. setState performs a shallow merge between the new and previous state, and triggers a re-render of the component. 
+setState takes either a key-value object or a function that returns a key-value object 
+Key-Value Object 
+this.setState({myKey: 'myValue'}); 
+Function 
+Using a function is useful for updating a value based off the existing state or props. 
+this.setState((previousState, currentProps) => { 
+return { 
+myInteger: previousState.myInteger+1 } }) 
+You can also pass an optional callback to setState that will be fired when the component has re-rendered with the new state. 
+this.setState({myKey: 'myValue'}, () => { 
+// Component has re-rendered... do something amazing! )); 
+Full Example 
+import React, { Component } from 'react'; import { AppRegistry, StyleSheet, Text, View, TouchableOpacity } from 'react-native'; 
+export default class MyParentComponent extends Component { 
+constructor(props) { 
+super(props); 
+this.state = { myInteger: 0 } 
+} getRandomInteger() { 
+const randomInt = Math.floor(Math.random()*100); 
+this.setState({ 
+myInteger: randomInt }); 
+} incrementInteger() { 
+this.setState((previousState, currentProps) => { 
+return { 
+myInteger: previousState.myInteger+1 } 
+GoalKicker.com – React Native Notes for Professionals 20 
+}); 
+} render() { 
+return <View style={styles.container}> 
+<Text>Parent Component Integer: {this.state.myInteger}</Text> 
+<MyChildComponent myInteger={this.state.myInteger} /> 
+<Button label="Get Random Integer" onPress={this.getRandomInteger.bind(this)} /> <Button label="Increment Integer" onPress={this.incrementInteger.bind(this)} /> 
+</View> 
+} }export default class MyChildComponent extends Component { 
+constructor(props) { 
+super(props); } render() { 
+// this will get updated when "MyParentComponent" state changes return <View> 
+<Text>Child Component Integer: {this.props.myInteger}</Text> </View> 
+} }export default class Button extends Component { 
+constructor(props) { 
+super(props); } render() { 
+return <TouchableOpacity onPress={this.props.onPress}> 
+<View style={styles.button}> 
+<Text style={styles.buttonText}>{this.props.label}</Text> </View> </TouchableOpacity> 
+} }const styles = StyleSheet.create({ 
+container: { flex: 1, justifyContent: 'center', alignItems: 'center', backgroundColor: '#F5FCFF', }, button: { 
+backgroundColor: '#444', padding: 10, marginTop: 10 }, buttonText: { 
+color: '#fff' 
+GoalKicker.com – React Native Notes for Professionals 21 
+} }); 
+AppRegistry.registerComponent('MyApp', () => MyParentComponent); 
+Section 6.2: Initialize State 
+You should initialize state inside the constructor function of your component like this: 
+export default class MyComponent extends Component { 
+constructor(props) { 
+super(props); 
+this.state = { myInteger: 0 } } render() { 
+return ( 
+<View> 
+<Text>Integer: {this.state.myInteger}</Text> </View> ) } }Using setState one can update the view. 
+GoalKicker.com – React Native Notes for Professionals 22 
+Chapter 7: Routing 
+Routing or navigation allows applications to between different screens. Its vital to a mobile app as it provides context to user about where they are, decouple user actions between screens and move between them, provide a state machine like model of the whole app. 
+Section 7.1: Navigator component 
+Navigator works for both IOS and android. 
+import React, { Component } from 'react'; import { Text, Navigator, TouchableHighlight } from 'react-native'; 
+export default class NavAllDay extends Component { 
+render() { return ( 
+<Navigator 
+initialRoute={{ title: 'Awesome Scene', index: 0 }} renderScene={(route, navigator) => 
+<Text>Hello {route.title}!</Text> } style={{padding: 100}} /> ); } }Routes to Navigator are provided as objects. You also provide a renderScene function that renders the scene for each route object. initialRoute is used to specify the first route. 
+GoalKicker.com – React Native Notes for Professionals 23 
+Chapter 8: Styling 
+Styles are defined within a JSON object with similar styling attribute names like in CSS. Such an object can either be put inline in the style prop of a component or it can be passed to the function StyleSheet.create(StyleObject) and be stored in a variable for shorter inline access by using a selector name for it similar to a class in CSS. 
+Section 8.1: Conditional Styling 
+<View style={[(this.props.isTrue) ? styles.bgcolorBlack : styles.bgColorWhite]}> 
+If the value of isTrue is true then it will have black background color otherwise white. 
+Section 8.2: Styling using inline styles 
+Each React Native component can take a style prop. You can pass it a JavaScript object with CSS-style style properties: 
+<Text style={{color:'red'}}>Red text</Text> 
+This can be inefficient as it has to recreate the object each time the component is rendered. Using a stylesheet is preferred. 
+Section 8.3: Styling using a stylesheet 
+import React, { Component } from 'react'; import { View, Text, StyleSheet } from 'react-native'; 
+const styles = StyleSheet.create({ 
+red: { color: 'red' }, big: { fontSize: 30 } }); 
+class Example extends Component { 
+render() { 
+return ( 
+<View> <Text style={styles.red}>Red</Text> <Text style={styles.big}>Big</Text> </View> ); } }StyleSheet.create() returns an object where the values are numbers. React Native knows to convert these numeric IDs into the correct style object. 
+Section 8.4: Adding multiple styles 
+You can pass an array to the style prop to apply multiple styles. When there is a conflict, the last one in the list takes precedence. 
+GoalKicker.com – React Native Notes for Professionals 24 
+import React, { Component } from 'react'; import { View, Text, StyleSheet } from 'react-native'; 
+const styles = StyleSheet.create({ 
+red: { color: 'red' }, greenUnderline: { 
+color: 'green', textDecoration: 'underline' }, big: { fontSize: 30 } }); 
+class Example extends Component { 
+render() { 
+return ( 
+<View> <Text style={[styles.red, styles.big]}>Big red</Text> 
+<Text style={[styles.red, styles.greenUnderline]}>Green underline</Text> <Text style={[styles.greenUnderline, styles.red]}>Red underline</Text> <Text style={[styles.greenUnderline, styles.red, styles.big]}>Big red underline</Text> <Text style={[styles.big, {color:'yellow'}]}>Big yellow</Text> 
+</View> ); } } 
+GoalKicker.com – React Native Notes for Professionals 25 
+Chapter 9: Layout 
+Section 9.1: Flexbox 
+Flexbox is a layout mode providing for the arrangement of elements on a page such that the elements behave predictably when the page layout must accommodate different screen sizes and different display devices. By default flexbox arranges children in a column. But you can change it to row using flexDirection: 'row'. 
+flexDirection 
+const Direction = (props)=>{ 
+return ( 
+<View style={styles.container}> 
+<Box/> <Box/> <Box/> <View style={{flexDirection:'row'}}> 
+<Box/> <Box/> <Box/> </View> </View> ) }const styles = StyleSheet.create({ 
+container: { 
+flex:1, backgroundColor: '#AED581', } }); 
+GoalKicker.com – React Native Notes for Professionals 26 
+Alignment axis 
+const AlignmentAxis = (props)=>{ 
+return ( 
+<View style={styles.container}> 
+<Box /> <View style={{flex:1, alignItems:'flex-end', justifyContent:'flex-end'}}> 
+<Box /> <Box /> </View> <Box /> </View> ) }const styles = StyleSheet.create({ 
+container: { 
+flex:1, backgroundColor: `#69B8CC`, }, text:{ 
+color: 'white', textAlign:'center' } }); 
+GoalKicker.com – React Native Notes for Professionals 27 
+GoalKicker.com – React Native Notes for Professionals 28 
+GoalKicker.com – React Native Notes for Professionals 29 
+Alignment 
+const Alignment = (props)=>{ 
+return ( 
+<View style={styles.container}> 
+<Box/> <View style={{alignItems:'center'}}> 
+<Box/> <View style={{flexDirection:'row'}}> 
+<Box/> <Box/> <Box/> </View> <Box/> </View> <Box/> </View> ) }const styles = StyleSheet.create({ 
+container: { 
+flex:1, backgroundColor: `#69B8CC`, }, text:{ 
+color: 'white', textAlign:'center' } }); 
+GoalKicker.com – React Native Notes for Professionals 30 
+Flex size 
+const FlexSize = (props)=>{ 
+return ( 
+<View style={styles.container}> 
+<View style={{flex:0.1}}> 
+<Box style={{flex:0.7}}/> <Box style={{backgroundColor: 'yellow'}}/> <Box/> <Box style={{flex:0.3, backgroundColor: 'yellow'}}/> </View> <View style={{flex:0.1}}> <Box style={{flex:1}}/> <Box style={{backgroundColor: 'yellow'}}/> <Box/> <Box style={{flex:1, backgroundColor: 'yellow'}}/> </View> </View> ) }const styles = StyleSheet.create({ 
+container: { 
+flex:1, flexDirection:'row', backgroundColor: colors[1], }, }); 
+GoalKicker.com – React Native Notes for Professionals 31 
+GoalKicker.com – React Native Notes for Professionals 32 
+GoalKicker.com – React Native Notes for Professionals 33 
+More about Facebook's flexbox implementation here. 
+GoalKicker.com – React Native Notes for Professionals 34 
+Chapter 10: Components 
+Section 10.1: Basic Component 
+import React, { Component } from 'react' import { View, Text, AppRegistry } from 'react-native' 
+class Example extends Component { 
+render () { 
+return ( <View> 
+<Text> I'm a basic Component </Text> </View> ) } }AppRegistry.registerComponent('Example', () => Example) 
+Section 10.2: Stateful Component 
+These components will have changing States. 
+import React, { Component } from 'react' import { View, Text, AppRegistry } from 'react-native' 
+class Example extends Component { 
+constructor (props) { 
+super(props) this.state = { 
+name: "Sriraman" } } render () { return ( <View> 
+<Text> Hi, {this.state.name}</Text> </View> ) } }AppRegistry.registerComponent('Example', () => Example) 
+Section 10.3: Stateless Component 
+As the name implies, Stateless Components do not have any local state. They are also known as Dumb Components. Without any local state, these components do not need lifecycle methods or much of the boilerplate that comes with a stateful component. 
+Class syntax is not required, you can simply do const name = ({props}) => ( ... ). Generally stateless components are more concise as a result. 
+Beneath is an example of two stateless components App and Title, with a demonstration of passing props between components: 
+GoalKicker.com – React Native Notes for Professionals 35 
+import React from 'react' import { View, Text, AppRegistry } from 'react-native' 
+const Title = ({Message}) => ( 
+<Text>{Message}</Text> ) const App = () => ( 
+<View> 
+<Title title='Example Stateless Component' /> </View> )AppRegistry.registerComponent('App', () => App) 
+This is the recommended pattern for components, when possible. As in the future optimisations can be made for these components, reducing memory allocations and unnecessary checks. 
+GoalKicker.com – React Native Notes for Professionals 36 
+Chapter 11: ListView 
+Section 11.1: Simple Example 
+ListView - A core component designed for efficient display of vertically scrolling lists of changing data. The minimal API is to create a ListView.DataSource, populate it with a simple array of data blobs, and instantiate a ListView component with that data source and a renderRow callback which takes a blob from the data array and returns a renderable component. 
+Minimal example: 
+getInitialState: function() { 
+var ds = new ListView.DataSource({rowHasChanged: (r1, r2) => r1 !== r2}); return { 
+dataSource: ds.cloneWithRows(['row 1', 'row 2']), }; },render: function() { 
+return ( 
+<ListView 
+dataSource={this.state.dataSource} renderRow={(rowData) => <Text>{rowData}</Text>} /> ); }, 
+ListView also supports more advanced features, including sections with sticky section headers, header and footer support, callbacks on reaching the end of the available data (onEndReached) and on the set of rows that are visible in the device viewport change (onChangeVisibleRows), and several performance optimizations. 
+There are a few performance operations designed to make ListView scroll smoothly while dynamically loading potentially very large (or conceptually infinite) data sets: 
+Only re-render changed rows - the rowHasChanged function provided to the data source tells the ListView if it needs to re-render a row because the source data has changed - see ListViewDataSource for more details. Rate-limited row rendering - By default, only one row is rendered per event-loop (customizable with the pageSize prop). This breaks up the work into smaller chunks to reduce the chance of dropping frames while rendering rows. 
+GoalKicker.com – React Native Notes for Professionals 37 
+Chapter 12: RefreshControl with ListView 
+Section 12.1: Refresh Control with ListView Full Example 
+RefreshControl is used inside a ScrollView or ListView to add pull to refresh functionality. at this example we will use it with ListView 
+'use strict' import React, { Component } from 'react'; import { StyleSheet, View, ListView, RefreshControl, Text } from 'react-native' 
+class RefreshControlExample extends Component { 
+constructor () { 
+super() this.state = { 
+refreshing: false, dataSource: new ListView.DataSource({ 
+rowHasChanged: (row1, row2) => row1 !== row2 }), cars : [ 
+{name:'Datsun',color:'White'}, {name:'Camry',color:'Green'} ] } } componentWillMount(){ 
+this.setState({ dataSource: 
+this.state.dataSource.cloneWithRows(this.state.cars) }) } render() { return ( 
+<View style={{flex:1}}> 
+<ListView 
+refreshControl={this._refreshControl()} dataSource={this.state.dataSource} renderRow={(car) => this._renderListView(car)}> </ListView> </View> ) } _renderListView(car){ 
+return( 
+<View style={styles.listView}> 
+<Text>{car.name}</Text> <Text>{car.color}</Text> </View> ) } _refreshControl(){ 
+return ( 
+<RefreshControl 
+refreshing={this.state.refreshing} onRefresh={()=>this._refreshListView()} /> ) } 
+GoalKicker.com – React Native Notes for Professionals 38 
+_refreshListView(){ 
+//Start Rendering Spinner this.setState({refreshing:true}) this.state.cars.push( 
+{name:'Fusion',color:'Black'}, {name:'Yaris',color:'Blue'} ) //Updating the dataSource with new data this.setState({ dataSource: 
+this.state.dataSource.cloneWithRows(this.state.cars) }) this.setState({refreshing:false}) //Stop Rendering Spinner } 
+}const styles = StyleSheet.create({ 
+listView: { 
+flex: 1, backgroundColor:'#fff', marginTop:10, marginRight:10, marginLeft:10, padding:10, borderWidth:.5, borderColor:'#dddddd', height:70 } 
+})module.exports = RefreshControlExample 
+Section 12.2: Refresh Control 
+_refreshControl(){ 
+return ( 
+<RefreshControl 
+refreshing={this.state.refreshing} onRefresh={()=>this._refreshListView()} /> ) } 
+refreshing: is the state of the spinner (true, false). 
+onRefresh: this function will invoke when refresh the ListView/ScrollView. 
+Section 12.3: onRefresh function Example 
+_refreshListView(){ 
+//Start Rendering Spinner this.setState({refreshing:true}) this.state.cars.push( 
+{name:'Fusion',color:'Black'}, {name:'Yaris',color:'Blue'} ) //Updating the dataSource with new data this.setState({ dataSource: 
+this.state.dataSource.cloneWithRows(this.state.cars) }) this.setState({refreshing:false}) //Stop Rendering Spinner 
+GoalKicker.com – React Native Notes for Professionals 39 
+} 
+here we are updating the array and after that we will update the dataSource. we can use fetch to request something from server and use async/await. 
+GoalKicker.com – React Native Notes for Professionals 40 
+Chapter 13: WebView 
+Webview can be used to load external webpages or html content. This component is there by default. 
+Section 13.1: Simple component using webview 
+import React, { Component } from 'react'; import { WebView } from 'react-native'; 
+class MyWeb extends Component { 
+render() { return ( 
+<WebView 
+source={{uri: 'https://github.com/facebook/react-native'}} style={{marginTop: 20}} /> ); } } 
+GoalKicker.com – React Native Notes for Professionals 41 
+Chapter 14: Command Line Instructions 
+Section 14.1: Check version installed 
+$ react-native -v 
+Example Output 
+react-native-cli: 0.2.0 react-native: n/a - not inside a React Native project directory //Output from different folder react-native: react-native: 0.30.0 // Output from the react native project directory 
+Section 14.2: Initialize and getting started with React Native project 
+To initialize 
+react-native init MyAwesomeProject 
+To initialize with a specific version of React Native 
+react-native init --version="0.36.0" MyAwesomeProject 
+To Run for Android 
+cd MyAwesomeProject react-native run-android 
+To Run for iOS 
+cd MyAwesomeProject react-native run-ios 
+Section 14.3: Upgrade existing project to latest RN version 
+In the app folder find package.json and modify the following line to include the latest version, save the file and close. 
+"react-native": "0.32.0" 
+In terminal: 
+$ npm install 
+Followed by 
+$ react-native upgrade 
+Section 14.4: Add android project for your app 
+If you either have apps generated with pre-android support or just did that on purpose, you can always add android project to your app. 
+GoalKicker.com – React Native Notes for Professionals 42 
+$ react-native android 
+This will generate android folder and index.android.js inside your app. 
+Section 14.5: Logging 
+Android 
+$ react-native log-android 
+iOS 
+$ react-native log-ios 
+Section 14.6: Start React Native Packager 
+$ react-native start 
+On latest version of React Native, no need to run the packager. It will run automatically. 
+By default this starts the server at port 8081. To specify which port the server is on 
+$ react-native start --port PORTNUMBER 
+GoalKicker.com – React Native Notes for Professionals 43 
+Chapter 15: HTTP Requests 
+Section 15.1: Using Promises with the fetch API and Redux 
+Redux is the most common state management library used with React-Native. The following example demonstrates how to use the fetch API and dispatch changes to your applications state reducer using redux-thunk. 
+export const fetchRecipes = (action) => { 
+return (dispatch, getState) => { 
+fetch('/recipes', { method: 'POST', headers: { 
+'Accept': 'application/json', 'Content-Type': 'application/json' }, body: JSON.stringify({ 
+recipeName, instructions, ingredients }) }) .then((res) => { 
+// If response was successful parse the json and dispatch an update if (res.ok) { 
+res.json().then((recipe) => { 
+dispatch({ 
+type: 'UPDATE_RECIPE', recipe }); }); } else { 
+// response wasn't successful so dispatch an error res.json().then((err) => { 
+dispatch({ 
+type: 'ERROR_RECIPE', message: err.reason, status: err.status }); }); } }) .catch((err) => { 
+// Runs if there is a general JavaScript error. dispatch(error('There was a problem with the request.')); }); }; };Section 15.2: HTTP with the fetch API 
+It should be noted that Fetch does not support progress callbacks. See: https://github.com/github/fetch/issues/89. 
+The alternative is to use XMLHttpRequest https://developer.mozilla.org/en-US/docs/Web/Events/progress. 
+fetch('https://mywebsite.com/mydata.json').then(json => console.log(json)); 
+fetch('/login', { method: 'POST', 
+GoalKicker.com – React Native Notes for Professionals 44 
+body: form, mode: 'cors', cache: 'default', }).then(session => onLogin(session), failure => console.error(failure)); 
+More details about fetch can be found at MDN 
+Section 15.3: Networking with XMLHttpRequest 
+var request = new XMLHttpRequest(); request.onreadystatechange = (e) => { 
+if (request.readyState !== 4) { 
+return; } if (request.status === 200) { 
+console.log('success', request.responseText); } else { 
+console.warn('error'); } };request.open('GET', 'https://mywebsite.com/endpoint/'); request.send(); 
+Section 15.4: WebSockets 
+var ws = new WebSocket('ws://host.com/path'); 
+ws.onopen = () => { 
+// connection opened 
+ws.send('something'); // send a message };ws.onmessage = (e) => { 
+// a message was received console.log(e.data); };ws.onerror = (e) => { // an error occurred console.log(e.message); };ws.onclose = (e) => { // connection closed console.log(e.code, e.reason); };Section 15.5: Http with axios 
+Configure 
+For web request you can also use library axios. 
+It's easy to configure. For this purpose you can create file axios.js for example: 
+GoalKicker.com – React Native Notes for Professionals 45 
+import * as axios from 'axios'; 
+var instance = axios.create(); instance.defaults.baseURL = serverURL; instance.defaults.timeout = 20000;] //... //and other options 
+export { instance as default }; 
+and then use it in any file you want. 
+Requests 
+To avoid using pattern 'Swiss knife' for every service on your backend you can create separate file with methods for this within folder for integration functionality: 
+import axios from '../axios'; import { 
+errorHandling } from '../common'; 
+const UserService = { 
+getCallToAction() { return axios.get('api/user/dosomething').then(response => response.data) 
+.catch(errorHandling); }, }export default UserService; 
+Testing 
+There is a special lib for testing axios: axios-mock-adapter. 
+With this lib you can set to axios any responce you want for testing it. Also you can configure some special errors for your axois'es methods. You can add it to your axios.js file created in prevous step: 
+import MockAdapter from 'axios-mock-adapter'; 
+var mock = new MockAdapter(instance); mock.onAny().reply(500); 
+for example. 
+Redux Store 
+Sometimes you need to add to headers authorize token, that you probably store in your redux store. 
+In this case you'll need another file, interceptors.js with this function: 
+export function getAuthToken(storeContainer) { 
+return config => { 
+let store = storeContainer.getState(); config.headers['Authorization'] = store.user.accessToken; return config; }; } 
+GoalKicker.com – React Native Notes for Professionals 46 
+Next in constructor of your root component you can add this: 
+axios.interceptors.request.use(getAuthToken(this.state.store)); 
+and then all your requests will be followed with your authorization token. 
+As you can see axios is very simple, configurable and useful library for applications based on react-native. 
+Section 15.6: Web Socket with Socket.io 
+Install socket.io-client 
+npm i socket.io-client --save 
+Import module 
+import SocketIOClient from 'socket.io-client/dist/socket.io.js' 
+Initialize in your constructor 
+constructor(props){ 
+super(props); this.socket = SocketIOClient('http://server:3000'); } 
+Now in order to use your socket connection properly, you should bind your functions in constructor too. Let's assume that we have to build a simple application, which will send a ping to a server via socket after every 5 seconds (consider this as ping), and then the application will get a reply from the server. To do so, let's first create these two functions: 
+_sendPing(){ 
+//emit a dong message to socket server socket.emit('ding'); }_getReply(data){ 
+//get reply from socket server, log it to console console.log('Reply from server:' + data); }Now, we need to bind these two functions in our constructor: 
+constructor(props){ 
+super(props); this.socket = SocketIOClient('http://server:3000'); 
+//bind the functions this._sendPing = this._sendPing.bind(this); this._getReply = this._getReply.bind(this); }After that, we also need to link _getReply function with the socket in order to receive the message from the socket server. To do this we need to attach our _getReply function with socket object. Add the following line to our constructor: 
+this.socket.on('dong', this._getReply); 
+GoalKicker.com – React Native Notes for Professionals 47 
+Now, whenever socket server emits with the 'dong' your application will able to receive it. 
+GoalKicker.com – React Native Notes for Professionals 48 
+Chapter 16: Platform Module 
+Section 16.1: Find the OS Type/Version 
+The first step is to import Platform from the 'react-native' package like so: 
+import { Platform } from 'react-native' 
+After you've done that, you can go ahead and access the OS type through Platform.OS allowing you to use it in conditional statements like 
+const styles = StyleSheet.create({ 
+height: (Platform.OS === 'ios') ? 200 : 100, }) 
+If you want to detect the Android version, you can use Platform.Version like so: 
+if (Platform.Version === 21) { 
+console.log('Running on Lollipop!'); }For iOS, Platform.Version is returning a String, for complex condition don't forget to parse it. 
+if (parseInt(Platform.Version, 10) >= 9) { 
+console.log('Running version higher than 8'); }If the platform specific logic is complex, one can render two different files based on platform. Ex: 
+MyTask.android.js 
+MyTask.ios.js 
+and require it using 
+const MyTask = require('./MyTask') 
+GoalKicker.com – React Native Notes for Professionals 49 
+Chapter 17: Images 
+Section 17.1: Image Module 
+You're going to have to import Image from the react-native package like so then use it: 
+import { Image } from 'react'; 
+<Image source={{uri: 'https://image-souce.com/awesomeImage'}} /> 
+You can also use a local image with a slightly different syntax but same logic like so: 
+import { Image } from 'react'; 
+<Image source={require('./img/myCoolImage.png')} /> 
+Note: You should give height, width to the image otherwise it won't show. 
+Section 17.2: Image Example 
+class ImageExample extends Component { 
+render() { return ( <View> 
+<Image style={{width: 30, height: 30}} 
+source={{uri: 'http://facebook.github.io/react/img/logo_og.png'}} /> </View> ); } }Section 17.3: Conditional Image Source 
+<Image style={[this.props.imageStyle]} 
+source={this.props.imagePath ? this.props.imagePath : require('../theme/images/resource.png')} /> 
+If the path is available in imagePath then it will be assigned to source else the default image path will be assigned. 
+Section 17.4: Using variable for image path 
+let imagePath = require("../../assets/list.png"); 
+<Image style={{height: 50, width: 50}} source={imagePath} /> 
+From external resource: 
+<Image style={{height: 50, width: 50}} source={{uri: userData.image}} /> 
+GoalKicker.com – React Native Notes for Professionals 50 
+Section 17.5: To fit an Image 
+<Image resizeMode="contain" 
+style={{height: 100, width: 100}} source={require('../assets/image.png')} /> 
+Try also cover, stretch, repeat and center parameters. 
+GoalKicker.com – React Native Notes for Professionals 51 
+Chapter 18: Custom Fonts 
+Section 18.1: Custom fonts for both Android and IOS 
+Create a folder in your project folder, and add your fonts to it. Example: 
+Example: Here we added a folder in root called "mystuff", then "fonts", and inside it we placed our fonts: 
+Add the below code in package.json. 
+{ ... "rnpm": { "assets": [ "path/to/fontfolder" ] }, ... } 
+For the example above, our package.json would now have a path of "mystuff/fonts": 
+"rnpm": { 
+"assets": [ 
+"mystuff/fonts" ] } 
+Run react-native link command. 
+Using custom fonts on project below code 
+<Text style={{ fontFamily: 'FONT-NAME' }}> My Text </Text> 
+Where FONT-NAME is the prefix platform specific. 
+Android 
+FONT-NAME is the words before the extension in file. Example: Your font's file name is Roboto-Regular.ttf, so you would set fontFamily: Roboto-Regular. 
+iOS 
+FONT-NAME is "Full Name" found after right clicking, on the font file, then clicking on "Get Info". ( Source: https://stackoverflow.com/a/16788493/2529614 ), in the screenshot below, the file name is MM Proxima Nova Ultra bold.otf, however "Full Name" is "Proxima Nova Semibold", thus you would set fontFamily: Proxima Nova Semibold. Screenshot - 
+GoalKicker.com – React Native Notes for Professionals 52 
+Run react-native run-ios or react-native run-android again (this will recompile with the resources) 
+Section 18.2: Steps to use custom fonts in React Native (Android) 
+Paste your fonts file inside android/app/src/main/assets/fonts/font_name.ttf 1. Recompile the Android app by running react-native run-android 2. Now, You can use fontFamily: 'font_name' in your React Native Styles 3. 
+Section 18.3: Steps to use custom fonts in React Native (iOS) 
+1. Include the font in your Xcode project. 
+2. Make sure that they are included in the Target Membership column 
+Click on the font from the navigator, and check if the font included. 
+GoalKicker.com – React Native Notes for Professionals 53 
+3. Check if the font included as Resource in your bundle 
+click on your Xcode project file, select "Build Phases, select "Copy Bundle Resources". Check if your font is added. 
+4. Include the font in Application Plist (Info.plist) 
+from the application main folder open Info.plist, click on "Information Property List", and then click the plus sign (+). from drop down list choose "Fonts provided by application". 
+5. Add Font name in Fonts provided by application 
+expand Fonts Provided by Application and add the Font Name exactly to value column 
+GoalKicker.com – React Native Notes for Professionals 54 
+GoalKicker.com – React Native Notes for Professionals 55 
+Use it in the Application 6. 
+<Text style={{fontFamily:'IndieFlower'}}> 
+Welcome to React Native! </Text> 
+Chapter 19: Animation API 
+Section 19.1: Animate an Image 
+class AnimatedImage extends Component { 
+constructor(props){ 
+super(props) this.state = { 
+logoMarginTop: new Animated.Value(200) } } componentDidMount(){ Animated.timing( 
+this.state.logoMarginTop, { toValue: 100 } ).start() } render () { return ( <View> 
+<Animated.Image source={require('../images/Logo.png')} style={[baseStyles.logo, { 
+marginTop: this.state.logoMarginTop }]} /> </View> ) } }This example is animating the image position by changing the margin. 
+GoalKicker.com – React Native Notes for Professionals 56 
