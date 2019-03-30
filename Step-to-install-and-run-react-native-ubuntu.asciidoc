@@ -1,0 +1,88 @@
+which java
+
+
+readlink -f /usr/bin/java
+
+ sudo apt-get update
+sudo apt-get install nodejs
+ sudo apt-get install npm
+node -v
+npm -v
+npm install -g react-native-cli
+ react-native -v  OUTPUT - react-native-cli:2.0.1
+react-native: n/a – not inside a React Native project directory
+Install Andriod Studio 
+Unzip the folder and go to “android-studio/bin” and run sh studio.sh
+Install the jdk (if not installed)
+Open this file sudo nano ~/.bashrc and set this path
+#AndroidDev Path
+export ANDROID_HOME=~/home/appideas-user1/Android/SDK
+export PATH=${PATH}:${ANDROID_HOME}/tools
+export PATH=${PATH}:${ANDROID_HOME}/platform-tools
+export JAVA_HOME= /usr/lib/jvm/java-8-openjdk-amd64/jre/bin/java
+export JAVA_HOME=/usr/lib/jvm/java-8-openjdk-amd64/jre
+=======================================================
+#AndroidDev Path
+export ANDROID_HOME=~/Android/SDK
+export PATH=${PATH}:${ANDROID_HOME}/tools
+export PATH=${PATH}:${ANDROID_HOME}/platform-tools
+export PATH=${PATH}:/usr/bin/adb
+export JAVA_HOME=/usr/lib/jvm/java-8-openjdk-amd64/jre
+
+To install jdk 
+sudo apt-get install openjdk-8-jdk
+
+
+
+To run react 
+1.react-native init MySampleApp
+
+1. Go to that folder,
+
+ cd MySampleApp
+
+2. Run the command to start package, make sure you started the emulator
+
+react-native start
+
+Open the project in android studio 
+
+Run the emulator
+
+react-native run-android
+
+
+https://zetawiki.com/wiki/Gradle_ERROR:_JAVA_HOME_is_set_to_an_invalid_directory
+
+https://habiletechnologies.com/blog/getting-started-react-native-complete-setup-guide/
+
+
+
+Generate apk:
+
+mkdir android/app/src/main/assets
+react-native bundle --platform android --dev false --entry-file index.js --bundle-output android/app/src/main/assets/index.android.bundle --assets-dest android/app/src/main/res
+react-native run-android
+
+Generate IOS buid
+
+react-native bundle --entry-file index.ios.js --platform ios --dev false --bundle-output ios/main.jsbundle --assets-dest ios
+
+
+
+
+
+
+To update the node js
+sudo npm cache clean -f 
+sudo npm install -g n 
+sudo n latest
+After this To install the react
+sudo npm install -g react-native-cli
+
+
+https://alligator.io/react/react-native-navigation/
+
+https://medium.freecodecamp.org/react-binding-patterns-5-approaches-for-handling-this-92c651b5af56
+
+
